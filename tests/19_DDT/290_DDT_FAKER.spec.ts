@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { faker } from '@faker-js/faker';
+import { faker } from '@faker-js/faker';//need to install fakerjs
 
 
 const users = faker.helpers.multiple(() => ({

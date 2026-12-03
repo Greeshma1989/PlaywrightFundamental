@@ -26,5 +26,5 @@ test('Automate Applitools', async ({ page }) => {
     console.log('Amount Cells:', totalAmountCell);
     console.log('Total Amount:', totalAmount);
 
- await page.pause();
+ //await page.pause();
 });
